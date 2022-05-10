@@ -1,11 +1,11 @@
-### PORTADA
+## PORTADA
 
 Facultad Ingeniería De Software
 Iberoamericana
 Actividad - 2
 Fundamentos de requerimientos de software
 
-GRUPO:
+### GRUPO:  
 
 Edwin Andres Legro Agudelo
 
